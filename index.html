@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tanushree Thakur — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Simple favicon placeholder -->
+    <meta name="description" content="Portfolio of Tanushree Thakur" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero">Tanushree Thakur</a>
+        <nav class="nav" id="nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero section with intro -->
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-card">
+            <h1>Hi, I'm Tanushree Thakur</h1>
+            <p class="lead">Material Science and Engineering student at NIT Patna. I build clean web interfaces &amp; enjoy learning web technologies.</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#contact">Contact Me</a>
+              <a class="btn ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+          <div class="hero-stats">
+            <!-- Simple info cards -->
+            <div class="info-card">
+              <h3>College</h3>
+              <p>NIT, Patna</p>
+            </div>
+            <div class="info-card">
+              <h3>Branch</h3>
+              <p>Material Science &amp; Engineering</p>
+            </div>
+            <div class="info-card">
+              <h3>Roll No.</h3>
+              <p>2558005</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me section -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="about-card">
+            <!-- Brief about text with details -->
+            <p>
+              I'm a student of Material Science and Engineering at NIT Patna. My interests include web development, version control, and building clean, accessible user interfaces.
+            </p>
+            <ul class="about-list">
+              <li><strong>Full Name:</strong> Tanushree Thakur</li>
+              <li><strong>Email:</strong> <a href="mailto:tanishathak@gmail.com">tanishathak@gmail.com</a></li>
+              <li><strong>College:</strong> NIT, Patna</li>
+              <li><strong>Roll No.:</strong> 2558005</li>
+              <li><strong>Branch:</strong> Material Science and Engineering</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills grid -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid" id="skillsGrid">
+            <!-- Skill cards inserted via HTML for clarity -->
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">GitHub</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section with simple form -->
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <form id="contactForm" class="contact-form">
+              <!-- Form fields are handled client-side; no backend required for mailto fallback -->
+              <label>
+                Your name
+                <input type="text" id="name" name="name" required />
+              </label>
+              <label>
+                Your email
+                <input type="email" id="email" name="email" required />
+              </label>
+              <label>
+                Message
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </label>
+              <div class="form-actions">
+                <button class="btn primary" type="submit">Send</button>
+                <button class="btn ghost" type="button" id="clearBtn">Clear</button>
+              </div>
+              <p class="form-note">This form opens your email client (no backend). Test locally or deploy to enable server-handling.</p>
+            </form>
+
+            <div class="contact-info">
+              <h3>Get in touch</h3>
+              <p>Email: <a href="mailto:tanishathak@gmail.com">tanishathak@gmail.com</a></p>
+              <p>GitHub: <a href="https://github.com/">https://github.com/</a></p>
+              <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noopener">(optional)</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Tanushree Thakur — Built with HTML, CSS &amp; JavaScript</p>
+        <a href="#hero" class="back-top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
